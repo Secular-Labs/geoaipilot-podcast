@@ -3,9 +3,22 @@
 <title>The GEOAIPilot Podcast</title><link>https://geoaipilot.com/</link><atom:link href="https://secular-labs.github.io/geoaipilot-podcast/feed-spotify.xml" rel="self" type="application/rss+xml"/><language>en</language>
 <description>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose, and get one answer that names a few businesses. This series explains, in plain language, how that answer is made and what you can do so your business can be part of it.
 
-Ten short episodes, each under six minutes, best heard in order. Plain words, no hype, and the limits of what we know said out loud.
+Twenty short episodes in two seasons, each under six minutes. Season 1 explains how AI assistants find and read a business. Season 2 answers the questions people search most, one fix per episode, each with a free check. Plain words, no hype, and the limits of what we know said out loud.
 
 Episodes:
+Season 2: Get found in AI search
+1. How to get ChatGPT to recommend your business: what you can and cannot control
+2. How to show up in Google AI Overviews and AI search results
+3. Schema markup for AI search: tell machines who you are
+4. llms.txt: what is it, and do you need one?
+5. robots.txt and AI bots: are you blocking ChatGPT, Claude and Perplexity?
+6. FAQ schema: answer the questions your customers ask
+7. How to get cited by Perplexity, Claude and Gemini
+8. Is SEO dead? SEO, GEO and AEO in plain words
+9. How to rank higher in AI search results, and stay there
+10. AI visibility checker: test your website free, from your browser or from Claude
+
+Season 1
 1. Is your business visible to ChatGPT, Claude, Gemini and Perplexity?
 2. The simple idea behind getting found by AI
 3. How ChatGPT and Claude read your website
@@ -24,9 +37,22 @@ All episodes, with transcripts: https://geoaipilot.com/podcast
 
 Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business. Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose, and get one answer that names a few businesses. This series explains, in plain language, how that answer is made and what you can do so your business can be part of it.
 
-Ten short episodes, each under six minutes, best heard in order. Plain words, no hype, and the limits of what we know said out loud.
+Twenty short episodes in two seasons, each under six minutes. Season 1 explains how AI assistants find and read a business. Season 2 answers the questions people search most, one fix per episode, each with a free check. Plain words, no hype, and the limits of what we know said out loud.
 
 Episodes:
+Season 2: Get found in AI search
+1. How to get ChatGPT to recommend your business: what you can and cannot control
+2. How to show up in Google AI Overviews and AI search results
+3. Schema markup for AI search: tell machines who you are
+4. llms.txt: what is it, and do you need one?
+5. robots.txt and AI bots: are you blocking ChatGPT, Claude and Perplexity?
+6. FAQ schema: answer the questions your customers ask
+7. How to get cited by Perplexity, Claude and Gemini
+8. Is SEO dead? SEO, GEO and AEO in plain words
+9. How to rank higher in AI search results, and stay there
+10. AI visibility checker: test your website free, from your browser or from Claude
+
+Season 1
 1. Is your business visible to ChatGPT, Claude, Gemini and Perplexity?
 2. The simple idea behind getting found by AI
 3. How ChatGPT and Claude read your website
@@ -608,7 +634,7 @@ You will come away able to answer:
 - Does a higher score prove more AI mentions?
 - What can one case study show, and what can it not?
 
-This is the last episode of season 1. Start again from episode 1, or send it to someone who runs a business.
+This is the last episode of season 1. Season 2, Get found in AI search, starts with: How to get ChatGPT to recommend your business: what you can and cannot control
 
 Read more: https://geoaipilot.com/research-adopsmind-case-study
 Free check of your website: https://geoaipilot.com
@@ -637,7 +663,7 @@ You will come away able to answer:
 - Does a higher score prove more AI mentions?
 - What can one case study show, and what can it not?
 
-This is the last episode of season 1. Start again from episode 1, or send it to someone who runs a business.
+This is the last episode of season 1. Season 2, Get found in AI search, starts with: How to get ChatGPT to recommend your business: what you can and cannot control
 
 Read more: https://geoaipilot.com/research-adopsmind-case-study
 Free check of your website: https://geoaipilot.com
@@ -647,5 +673,801 @@ One organisation and no control site, so the results cannot be generalised. The 
 
 Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep10.m4a" length="1270646" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e10</guid>
-<pubDate>Wed, 23 Dec 2026 12:10:00 +0000</pubDate><itunes:duration>306</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-adopsmind-case-study</link></item>
+<pubDate>Wed, 23 Dec 2026 12:10:00 +0000</pubDate><itunes:duration>306</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-adopsmind-case-study</link></item><item><title>How to get ChatGPT to recommend your business: what you can and cannot control</title><description>Season 2, episode 1 of 10. Many people ask how to get ChatGPT, Claude, Gemini or Perplexity to recommend their business. Here is the honest answer, and the part you do control.
+
+Nobody can make ChatGPT, Claude, Gemini or Perplexity recommend a business. What you can control is whether they can read your website and understand who you are. We checked 300 small-business home pages to see how many get that part right.
+
+In this episode:
+- What you cannot control, and what you can
+- 300 small-business home pages, 36 checks each
+- The most common gap: the site does not say who it is
+- What is rarely the problem: being blocked
+- What this season covers, one fix at a time
+
+You will come away able to answer:
+- How do I get ChatGPT to recommend my business?
+- How do I get ChatGPT to recommend my local business?
+- Can I pay to be recommended by ChatGPT?
+- Why is my business not showing up in ChatGPT?
+- What do AI assistants need from my website?
+- How ready are small-business websites for AI search?
+- Do most websites block AI crawlers?
+- What should I fix first for AI search?
+
+Key facts in this episode:
+- 300 small-business home pages checked: dentists, hotels, lawyers and local shops in the UK, the US and India
+- 36 checks on each page; the middle score was 72 out of 100
+- 74% had no llms.txt file
+- 40% had no label in the code naming the business
+- 31% had no structured data at all
+- 18% showed under 300 words without scripts
+- 17% had no sitemap at the usual address
+- Only 1% blocked AI search crawlers
+
+Searches this episode answers: how to get chatgpt to recommend your business, how to get chatgpt to recommend your product, how to get mentioned by chatgpt, ai search readiness, small business ai search.
+
+Next, episode 2: How to show up in Google AI Overviews and AI search results
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/ai-search-readiness-2026
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The study measures how readable a home page is, not whether an AI assistant names or recommends the business. Secular Labs makes the audit used and sells related services. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 1 of 10. Many people ask how to get ChatGPT, Claude, Gemini or Perplexity to recommend their business. Here is the honest answer, and the part you do control.
+
+Nobody can make ChatGPT, Claude, Gemini or Perplexity recommend a business. What you can control is whether they can read your website and understand who you are. We checked 300 small-business home pages to see how many get that part right.
+
+In this episode:
+- What you cannot control, and what you can
+- 300 small-business home pages, 36 checks each
+- The most common gap: the site does not say who it is
+- What is rarely the problem: being blocked
+- What this season covers, one fix at a time
+
+You will come away able to answer:
+- How do I get ChatGPT to recommend my business?
+- How do I get ChatGPT to recommend my local business?
+- Can I pay to be recommended by ChatGPT?
+- Why is my business not showing up in ChatGPT?
+- What do AI assistants need from my website?
+- How ready are small-business websites for AI search?
+- Do most websites block AI crawlers?
+- What should I fix first for AI search?
+
+Key facts in this episode:
+- 300 small-business home pages checked: dentists, hotels, lawyers and local shops in the UK, the US and India
+- 36 checks on each page; the middle score was 72 out of 100
+- 74% had no llms.txt file
+- 40% had no label in the code naming the business
+- 31% had no structured data at all
+- 18% showed under 300 words without scripts
+- 17% had no sitemap at the usual address
+- Only 1% blocked AI search crawlers
+
+Searches this episode answers: how to get chatgpt to recommend your business, how to get chatgpt to recommend your product, how to get mentioned by chatgpt, ai search readiness, small business ai search.
+
+Next, episode 2: How to show up in Google AI Overviews and AI search results
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/ai-search-readiness-2026
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The study measures how readable a home page is, not whether an AI assistant names or recommends the business. Secular Labs makes the audit used and sells related services. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep11.m4a" length="674502" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e01</guid>
+<pubDate>Thu, 24 Dec 2026 18:01:00 +0000</pubDate><itunes:duration>163</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/ai-search-readiness-2026</link></item><item><title>How to show up in Google AI Overviews and AI search results</title><description>Season 2, episode 2 of 10. Before any AI answer can use your page, the page has to be found, opened and read. This episode is about the title, the description and text that shows without scripts.
+
+Before any AI answer can use your page, the page has to be found, opened and read. This episode covers what Google says about AI Overviews, and the basics every AI search tool needs: a clear title, a real description and text that shows without scripts.
+
+In this episode:
+- What Google itself says about AI Overviews
+- The title and description: the two lines read first
+- Text that shows without scripts
+- What we found on 401 home pages
+- A free check you can run today
+
+You will come away able to answer:
+- How do I show up in Google AI Overviews?
+- How do I get listed in Google AI Overview?
+- How do I show up in AI search results?
+- Is there a special tag or file for AI Overviews?
+- How long should a page title and meta description be?
+- Can AI tools read text that is added by JavaScript?
+- How do I check my title and description?
+- Does a good title put me in an AI answer?
+
+Key facts in this episode:
+- Google&#x27;s guidance lists no special file or tag for AI Overviews: a page must be indexed and eligible to show in Google Search with a snippet
+- Our checker looks for a title of 10 to 70 characters and a description of 50 to 170
+- On 401 home pages, 39% had no description of a useful length
+- 17% showed under 300 words without scripts
+- 98% let AI search tools in
+
+Searches this episode answers: how to show up in google ai overview, how to appear in google ai overview, how to show up in ai search results, meta description for ai search, meta tag checker.
+
+Next, episode 3: Schema markup for AI search: tell machines who you are
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/meta-tag-checker
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+We have no study of our own on Google AI Overviews; that part reports Google&#x27;s published guidance, which can change. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 2 of 10. Before any AI answer can use your page, the page has to be found, opened and read. This episode is about the title, the description and text that shows without scripts.
+
+Before any AI answer can use your page, the page has to be found, opened and read. This episode covers what Google says about AI Overviews, and the basics every AI search tool needs: a clear title, a real description and text that shows without scripts.
+
+In this episode:
+- What Google itself says about AI Overviews
+- The title and description: the two lines read first
+- Text that shows without scripts
+- What we found on 401 home pages
+- A free check you can run today
+
+You will come away able to answer:
+- How do I show up in Google AI Overviews?
+- How do I get listed in Google AI Overview?
+- How do I show up in AI search results?
+- Is there a special tag or file for AI Overviews?
+- How long should a page title and meta description be?
+- Can AI tools read text that is added by JavaScript?
+- How do I check my title and description?
+- Does a good title put me in an AI answer?
+
+Key facts in this episode:
+- Google&#x27;s guidance lists no special file or tag for AI Overviews: a page must be indexed and eligible to show in Google Search with a snippet
+- Our checker looks for a title of 10 to 70 characters and a description of 50 to 170
+- On 401 home pages, 39% had no description of a useful length
+- 17% showed under 300 words without scripts
+- 98% let AI search tools in
+
+Searches this episode answers: how to show up in google ai overview, how to appear in google ai overview, how to show up in ai search results, meta description for ai search, meta tag checker.
+
+Next, episode 3: Schema markup for AI search: tell machines who you are
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/meta-tag-checker
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+We have no study of our own on Google AI Overviews; that part reports Google&#x27;s published guidance, which can change. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep12.m4a" length="659920" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e02</guid>
+<pubDate>Thu, 24 Dec 2026 18:02:00 +0000</pubDate><itunes:duration>159</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/meta-tag-checker</link></item><item><title>Schema markup for AI search: tell machines who you are</title><description>Season 2, episode 3 of 10. Schema markup is the sign above the shop door, written for machines. Four in ten small-business websites do not have it. Here is what it is and how to check yours.
+
+Schema markup, also called structured data, is a short label in a page&#x27;s code that states which business the site belongs to. In our study of 300 small-business websites, 40% had no such label. This episode explains what it is and how to check yours.
+
+In this episode:
+- What schema markup is, in plain words
+- Four in ten small-business sites have no label naming the business
+- The five facts the label should carry
+- Why the label must match what the page says
+- A free check, and what it cannot tell you
+
+You will come away able to answer:
+- What is schema markup?
+- Does schema markup help with AI search?
+- What is structured data, in simple words?
+- What is JSON-LD?
+- What is Organization schema?
+- What should Organization schema include?
+- How do I check my structured data?
+- Can I put things in schema that are not on the page?
+
+Key facts in this episode:
+- 40% of 300 small-business home pages had no label naming the business
+- 31% had no structured data at all
+- 41% of 401 home pages in a second study had no such label
+- The Organization label should carry name, web address, logo, description and same-as links
+- 12 of 32 companies that sell SEO and GEO tools did not have a complete Organization label
+
+Searches this episode answers: schema markup for ai search, schema markup for ai overviews, schema markup for ai visibility, what is schema markup, structured data checker.
+
+Next, episode 4: llms.txt: what is it, and do you need one?
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/structured-data-checker
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The checker shows that markup is present and complete, not that every value is true or that a search engine will show a rich result. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 3 of 10. Schema markup is the sign above the shop door, written for machines. Four in ten small-business websites do not have it. Here is what it is and how to check yours.
+
+Schema markup, also called structured data, is a short label in a page&#x27;s code that states which business the site belongs to. In our study of 300 small-business websites, 40% had no such label. This episode explains what it is and how to check yours.
+
+In this episode:
+- What schema markup is, in plain words
+- Four in ten small-business sites have no label naming the business
+- The five facts the label should carry
+- Why the label must match what the page says
+- A free check, and what it cannot tell you
+
+You will come away able to answer:
+- What is schema markup?
+- Does schema markup help with AI search?
+- What is structured data, in simple words?
+- What is JSON-LD?
+- What is Organization schema?
+- What should Organization schema include?
+- How do I check my structured data?
+- Can I put things in schema that are not on the page?
+
+Key facts in this episode:
+- 40% of 300 small-business home pages had no label naming the business
+- 31% had no structured data at all
+- 41% of 401 home pages in a second study had no such label
+- The Organization label should carry name, web address, logo, description and same-as links
+- 12 of 32 companies that sell SEO and GEO tools did not have a complete Organization label
+
+Searches this episode answers: schema markup for ai search, schema markup for ai overviews, schema markup for ai visibility, what is schema markup, structured data checker.
+
+Next, episode 4: llms.txt: what is it, and do you need one?
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/structured-data-checker
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The checker shows that markup is present and complete, not that every value is true or that a search engine will show a rich result. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep13.m4a" length="649221" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e03</guid>
+<pubDate>Thu, 24 Dec 2026 18:03:00 +0000</pubDate><itunes:duration>157</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/structured-data-checker</link></item><item><title>llms.txt: what is it, and do you need one?</title><description>Season 2, episode 4 of 10. llms.txt is a short guide file for AI assistants. It is a proposal, not a promise. Here is what goes in it, and where it belongs on your to-do list.
+
+llms.txt is a short text file that lists your key pages for AI assistants. It is a proposal, not an official standard, and no major AI provider has promised to use it. This episode explains what it is, what it cannot do, and how to make one in a few minutes.
+
+In this episode:
+- What llms.txt is, in plain words
+- What it is not: a standard or a promise
+- How many sites have one
+- What goes in the file
+- Make one free, in your browser
+
+You will come away able to answer:
+- What is llms.txt?
+- Do I need an llms.txt file?
+- Is llms.txt an official standard?
+- Does ChatGPT or Claude use llms.txt?
+- What goes in an llms.txt file?
+- Where do I put llms.txt on my website?
+- What is the difference between llms.txt and robots.txt?
+- How do I create an llms.txt file?
+
+Key facts in this episode:
+- llms.txt is a proposed convention, not an official standard
+- No major AI provider has promised to use it
+- 74% of 300 small-business home pages had no llms.txt
+- 13 of 32 companies that sell SEO and GEO tools had one
+- The file holds a title line, a one-line summary and links to key pages, at yoursite.com/llms.txt
+
+Searches this episode answers: llms.txt, llms.txt what is it, llms.txt example, llms.txt generator, llms.txt vs robots.txt.
+
+Next, episode 5: robots.txt and AI bots: are you blocking ChatGPT, Claude and Perplexity?
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/llms-txt-generator
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+llms.txt is cheap to add and harmless, but nobody has shown that it changes where a business appears. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 4 of 10. llms.txt is a short guide file for AI assistants. It is a proposal, not a promise. Here is what goes in it, and where it belongs on your to-do list.
+
+llms.txt is a short text file that lists your key pages for AI assistants. It is a proposal, not an official standard, and no major AI provider has promised to use it. This episode explains what it is, what it cannot do, and how to make one in a few minutes.
+
+In this episode:
+- What llms.txt is, in plain words
+- What it is not: a standard or a promise
+- How many sites have one
+- What goes in the file
+- Make one free, in your browser
+
+You will come away able to answer:
+- What is llms.txt?
+- Do I need an llms.txt file?
+- Is llms.txt an official standard?
+- Does ChatGPT or Claude use llms.txt?
+- What goes in an llms.txt file?
+- Where do I put llms.txt on my website?
+- What is the difference between llms.txt and robots.txt?
+- How do I create an llms.txt file?
+
+Key facts in this episode:
+- llms.txt is a proposed convention, not an official standard
+- No major AI provider has promised to use it
+- 74% of 300 small-business home pages had no llms.txt
+- 13 of 32 companies that sell SEO and GEO tools had one
+- The file holds a title line, a one-line summary and links to key pages, at yoursite.com/llms.txt
+
+Searches this episode answers: llms.txt, llms.txt what is it, llms.txt example, llms.txt generator, llms.txt vs robots.txt.
+
+Next, episode 5: robots.txt and AI bots: are you blocking ChatGPT, Claude and Perplexity?
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/llms-txt-generator
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+llms.txt is cheap to add and harmless, but nobody has shown that it changes where a business appears. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep14.m4a" length="634898" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e04</guid>
+<pubDate>Thu, 24 Dec 2026 18:04:00 +0000</pubDate><itunes:duration>153</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/llms-txt-generator</link></item><item><title>robots.txt and AI bots: are you blocking ChatGPT, Claude and Perplexity?</title><description>Season 2, episode 5 of 10. One line in a small file can turn AI assistants away from your whole website. Here is how to find out, and what that file can and cannot do.
+
+robots.txt is the file where a website tells crawlers what they may read. A single line in it can turn AI assistants away without the owner knowing. This episode shows how to check yours in seconds, and what the file can and cannot do.
+
+In this episode:
+- What robots.txt is
+- Two kinds of AI crawler: answering now, and collecting for training
+- How often sites block AI search crawlers
+- How a block happens by accident
+- A free check, and its limits
+
+You will come away able to answer:
+- What is robots.txt?
+- Is my website blocking ChatGPT?
+- How do I allow AI bots in robots.txt?
+- What is the difference between GPTBot and OAI-SearchBot?
+- What are ClaudeBot, Claude-SearchBot and PerplexityBot?
+- Should I block AI training crawlers?
+- Can a firewall block AI crawlers even if robots.txt allows them?
+- How do I check which AI crawlers can read my site?
+
+Key facts in this episode:
+- 1% of 300 small-business home pages blocked AI search crawlers
+- 98% of 401 home pages let AI search tools in
+- The free check reads robots.txt for eleven crawlers: OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, Googlebot, Google-Extended, Bingbot and CCBot
+- robots.txt rules are requests, not locks
+
+Searches this episode answers: robots.txt ai bots, robots txt ai crawler, robots txt ai training, block gptbot, ai crawler checker.
+
+Next, episode 6: FAQ schema: answer the questions your customers ask
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/ai-crawler-check
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The check reads robots.txt only. A firewall, a login wall or a server setting can still block a crawler, and allowing a crawler does not mean it will visit. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 5 of 10. One line in a small file can turn AI assistants away from your whole website. Here is how to find out, and what that file can and cannot do.
+
+robots.txt is the file where a website tells crawlers what they may read. A single line in it can turn AI assistants away without the owner knowing. This episode shows how to check yours in seconds, and what the file can and cannot do.
+
+In this episode:
+- What robots.txt is
+- Two kinds of AI crawler: answering now, and collecting for training
+- How often sites block AI search crawlers
+- How a block happens by accident
+- A free check, and its limits
+
+You will come away able to answer:
+- What is robots.txt?
+- Is my website blocking ChatGPT?
+- How do I allow AI bots in robots.txt?
+- What is the difference between GPTBot and OAI-SearchBot?
+- What are ClaudeBot, Claude-SearchBot and PerplexityBot?
+- Should I block AI training crawlers?
+- Can a firewall block AI crawlers even if robots.txt allows them?
+- How do I check which AI crawlers can read my site?
+
+Key facts in this episode:
+- 1% of 300 small-business home pages blocked AI search crawlers
+- 98% of 401 home pages let AI search tools in
+- The free check reads robots.txt for eleven crawlers: OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, Googlebot, Google-Extended, Bingbot and CCBot
+- robots.txt rules are requests, not locks
+
+Searches this episode answers: robots.txt ai bots, robots txt ai crawler, robots txt ai training, block gptbot, ai crawler checker.
+
+Next, episode 6: FAQ schema: answer the questions your customers ask
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/ai-crawler-check
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The check reads robots.txt only. A firewall, a login wall or a server setting can still block a crawler, and allowing a crawler does not mean it will visit. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep15.m4a" length="668582" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e05</guid>
+<pubDate>Thu, 24 Dec 2026 18:05:00 +0000</pubDate><itunes:duration>162</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/ai-crawler-check</link></item><item><title>FAQ schema: answer the questions your customers ask</title><description>Season 2, episode 6 of 10. People ask AI assistants questions in full sentences. A page that already holds the question and a direct answer is easy to use. Here is how to write and mark up yours.
+
+People ask AI assistants questions. A page that already holds the question and a direct answer gives an assistant something clear to use. This episode covers writing real questions and answers, marking them up as FAQ schema, and what that markup can and cannot do.
+
+In this episode:
+- Why questions and answers suit AI search
+- Start from questions customers really ask
+- What FAQ schema is
+- The rule: the markup must match the page
+- Make the markup free, and what to expect
+
+You will come away able to answer:
+- What is FAQ schema?
+- Is FAQ schema still worth it?
+- Does FAQ schema help with AI search?
+- How do I write FAQs for my website?
+- How do I add FAQ schema markup?
+- Can FAQ markup include questions that are not on the page?
+- Do search engines still show FAQ rich results?
+- Is there a free FAQ schema generator?
+
+Key facts in this episode:
+- 3 of 32 companies that sell SEO and GEO tools had FAQ markup on the home page, the check passed by the fewest pages
+- 22 of 32 used question-style headings
+- The markup must match questions and answers visible on the page
+- Search engines now show FAQ rich results for few sites
+
+Searches this episode answers: faq schema, faq schema generator, faq schema markup, faq schema example, faq schema for ai search.
+
+Next, episode 7: How to get cited by Perplexity, Claude and Gemini
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/faq-schema-generator
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+Add FAQ markup to help machines read the page, not to win a bigger search listing. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 6 of 10. People ask AI assistants questions in full sentences. A page that already holds the question and a direct answer is easy to use. Here is how to write and mark up yours.
+
+People ask AI assistants questions. A page that already holds the question and a direct answer gives an assistant something clear to use. This episode covers writing real questions and answers, marking them up as FAQ schema, and what that markup can and cannot do.
+
+In this episode:
+- Why questions and answers suit AI search
+- Start from questions customers really ask
+- What FAQ schema is
+- The rule: the markup must match the page
+- Make the markup free, and what to expect
+
+You will come away able to answer:
+- What is FAQ schema?
+- Is FAQ schema still worth it?
+- Does FAQ schema help with AI search?
+- How do I write FAQs for my website?
+- How do I add FAQ schema markup?
+- Can FAQ markup include questions that are not on the page?
+- Do search engines still show FAQ rich results?
+- Is there a free FAQ schema generator?
+
+Key facts in this episode:
+- 3 of 32 companies that sell SEO and GEO tools had FAQ markup on the home page, the check passed by the fewest pages
+- 22 of 32 used question-style headings
+- The markup must match questions and answers visible on the page
+- Search engines now show FAQ rich results for few sites
+
+Searches this episode answers: faq schema, faq schema generator, faq schema markup, faq schema example, faq schema for ai search.
+
+Next, episode 7: How to get cited by Perplexity, Claude and Gemini
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/free-tools/faq-schema-generator
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+Add FAQ markup to help machines read the page, not to win a bigger search listing. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep16.m4a" length="619140" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e06</guid>
+<pubDate>Thu, 24 Dec 2026 18:06:00 +0000</pubDate><itunes:duration>150</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/faq-schema-generator</link></item><item><title>How to get cited by Perplexity, Claude and Gemini</title><description>Season 2, episode 7 of 10. When an assistant cites a source, it points to a page it could quote. Three short rules make yours easier to quote: say it clearly, say it consistently, prove it.
+
+When an AI assistant cites a source, it is choosing a page it can quote and has reason to trust. No one can force a citation. This episode covers the three things that make a page citable: say it clearly, say it consistently, and prove it.
+
+In this episode:
+- What a citation is, and why no one can force it
+- Say it clearly: a sentence an assistant can quote
+- Say it consistently: the same facts everywhere
+- Prove it: authors, dates and sources
+- What even specialist sites leave out
+
+You will come away able to answer:
+- How do I get cited by AI?
+- How do I get cited by Perplexity?
+- How do I get cited by Claude or Gemini?
+- How do I get my website cited by ChatGPT?
+- What makes a page quotable by an AI assistant?
+- Do author names and dates matter for AI search?
+- Why should my business details be the same everywhere?
+- Does a higher score mean more citations?
+
+Key facts in this episode:
+- Three rules: say it clearly, say it consistently, prove it
+- 4 of 32 companies that sell SEO and GEO tools named an author or creator on the home page
+- 13 of 32 showed a publication or update date
+- Nothing we have published shows that a higher score brings more citations
+
+Searches this episode answers: how to get cited by ai, how to get cited by perplexity, how to get cited by claude, how to get cited by llms, how to get mentioned by ai.
+
+Next, episode 8: Is SEO dead? SEO, GEO and AEO in plain words
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/how-it-works
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+No check guarantees a citation, and answers vary by question, by assistant and by day. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 7 of 10. When an assistant cites a source, it points to a page it could quote. Three short rules make yours easier to quote: say it clearly, say it consistently, prove it.
+
+When an AI assistant cites a source, it is choosing a page it can quote and has reason to trust. No one can force a citation. This episode covers the three things that make a page citable: say it clearly, say it consistently, and prove it.
+
+In this episode:
+- What a citation is, and why no one can force it
+- Say it clearly: a sentence an assistant can quote
+- Say it consistently: the same facts everywhere
+- Prove it: authors, dates and sources
+- What even specialist sites leave out
+
+You will come away able to answer:
+- How do I get cited by AI?
+- How do I get cited by Perplexity?
+- How do I get cited by Claude or Gemini?
+- How do I get my website cited by ChatGPT?
+- What makes a page quotable by an AI assistant?
+- Do author names and dates matter for AI search?
+- Why should my business details be the same everywhere?
+- Does a higher score mean more citations?
+
+Key facts in this episode:
+- Three rules: say it clearly, say it consistently, prove it
+- 4 of 32 companies that sell SEO and GEO tools named an author or creator on the home page
+- 13 of 32 showed a publication or update date
+- Nothing we have published shows that a higher score brings more citations
+
+Searches this episode answers: how to get cited by ai, how to get cited by perplexity, how to get cited by claude, how to get cited by llms, how to get mentioned by ai.
+
+Next, episode 8: Is SEO dead? SEO, GEO and AEO in plain words
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/how-it-works
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+No check guarantees a citation, and answers vary by question, by assistant and by day. The survey of 32 companies is small and not random. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep17.m4a" length="619464" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e07</guid>
+<pubDate>Thu, 24 Dec 2026 18:07:00 +0000</pubDate><itunes:duration>150</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/how-it-works</link></item><item><title>Is SEO dead? SEO, GEO and AEO in plain words</title><description>Season 2, episode 8 of 10. Is SEO dead? Our answer is no, and here is the evidence, with what SEO, AEO and GEO each aim for and where the real change is.
+
+AI assistants have not made SEO pointless. Of the 36 checks in our audit, 23 are established web and search practice. This episode explains what SEO, AEO and GEO each aim for, what carries over, what is new, and how strong the evidence is for each part.
+
+In this episode:
+- SEO, AEO and GEO: three goals
+- Is SEO dead? What our 36 checks say
+- Evidence grades: from must-have to proposal
+- The six areas and how they are weighted
+- Where the real change is
+
+You will come away able to answer:
+- Is SEO dead?
+- Is SEO dead because of AI?
+- What is the difference between SEO, AEO and GEO?
+- What is GEO in SEO?
+- What is generative engine optimization?
+- What is answer engine optimization?
+- Does SEO still matter for ChatGPT and AI search?
+- What has AI really changed for websites?
+
+Key facts in this episode:
+- 36 checks, each with an evidence grade
+- Grade A, 4 checks: without it a page may not be fetched or read
+- Grade B, 23 checks: established web and search practice
+- Grade C, 6 checks: plausible, with limited evidence
+- Grade D, 3 checks: a proposal, or minor for AI answers
+- Weights: structured data 20%, content 20%, trust and freshness 18%, meta tags 15%, AI crawler access 14%, discovery 14%
+
+Searches this episode answers: is seo dead, is seo dead because of ai, aeo vs geo vs seo, what is geo seo, generative engine optimization.
+
+Next, episode 9: How to rank higher in AI search results, and stay there
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/research-seo-to-geo
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+No check guarantees a mention, and nothing in the paper shows that a higher score predicts more mentions. The paper is not peer reviewed, and Secular Labs builds and sells the audit it describes. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 8 of 10. Is SEO dead? Our answer is no, and here is the evidence, with what SEO, AEO and GEO each aim for and where the real change is.
+
+AI assistants have not made SEO pointless. Of the 36 checks in our audit, 23 are established web and search practice. This episode explains what SEO, AEO and GEO each aim for, what carries over, what is new, and how strong the evidence is for each part.
+
+In this episode:
+- SEO, AEO and GEO: three goals
+- Is SEO dead? What our 36 checks say
+- Evidence grades: from must-have to proposal
+- The six areas and how they are weighted
+- Where the real change is
+
+You will come away able to answer:
+- Is SEO dead?
+- Is SEO dead because of AI?
+- What is the difference between SEO, AEO and GEO?
+- What is GEO in SEO?
+- What is generative engine optimization?
+- What is answer engine optimization?
+- Does SEO still matter for ChatGPT and AI search?
+- What has AI really changed for websites?
+
+Key facts in this episode:
+- 36 checks, each with an evidence grade
+- Grade A, 4 checks: without it a page may not be fetched or read
+- Grade B, 23 checks: established web and search practice
+- Grade C, 6 checks: plausible, with limited evidence
+- Grade D, 3 checks: a proposal, or minor for AI answers
+- Weights: structured data 20%, content 20%, trust and freshness 18%, meta tags 15%, AI crawler access 14%, discovery 14%
+
+Searches this episode answers: is seo dead, is seo dead because of ai, aeo vs geo vs seo, what is geo seo, generative engine optimization.
+
+Next, episode 9: How to rank higher in AI search results, and stay there
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/research-seo-to-geo
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+No check guarantees a mention, and nothing in the paper shows that a higher score predicts more mentions. The paper is not peer reviewed, and Secular Labs builds and sells the audit it describes. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep18.m4a" length="653310" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e08</guid>
+<pubDate>Thu, 24 Dec 2026 18:08:00 +0000</pubDate><itunes:duration>158</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-seo-to-geo</link></item><item><title>How to rank higher in AI search results, and stay there</title><description>Season 2, episode 9 of 10. AI search has no fixed ranking. What can be measured is how ready a website is, and that can rise and fall. Here is what 401 websites did between two checks.
+
+AI search has no fixed ranking to climb, but a website&#x27;s readiness can be measured, improved and lost again. We scored 401 home pages and checked them all a second time: 70 scored higher, 302 the same and 27 lower. This episode covers what changed and how to keep a gain.
+
+In this episode:
+- Why AI search has no ranking to climb
+- 401 websites, checked twice
+- 70 higher, 302 the same, 27 lower
+- The lowest scorers improved the most
+- Why scores slip, and a simple routine
+
+You will come away able to answer:
+- How do I rank higher in AI search results?
+- How do I rank in ChatGPT search?
+- Is there a ranking in AI search?
+- Can a website&#x27;s AI readiness score improve?
+- How fast can an AI readiness score change?
+- Why did my website&#x27;s score go down?
+- How often should I check my website for AI search?
+- Does a higher readiness score mean more AI mentions?
+
+Key facts in this episode:
+- 401 home pages scored between 25 November and 19 December 2026; 399 could be scored again on 20 December
+- 70 scored higher, 302 stayed the same, 27 scored lower
+- The middle score went from 70 to 72 out of 100
+- 18 websites rose by 10 points or more; their middle score went from 44 to 81
+
+Searches this episode answers: how to rank higher in ai search, how to rank in ai search results, how to rank in chatgpt, how to rank on gemini, ai readiness score.
+
+Next, episode 10: AI visibility checker: test your website free, from your browser or from Claude
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/can-chatgpt-read-your-website
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The study shows that readiness can be raised and lost. It does not show that mentions follow. The audit is our own product. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 9 of 10. AI search has no fixed ranking. What can be measured is how ready a website is, and that can rise and fall. Here is what 401 websites did between two checks.
+
+AI search has no fixed ranking to climb, but a website&#x27;s readiness can be measured, improved and lost again. We scored 401 home pages and checked them all a second time: 70 scored higher, 302 the same and 27 lower. This episode covers what changed and how to keep a gain.
+
+In this episode:
+- Why AI search has no ranking to climb
+- 401 websites, checked twice
+- 70 higher, 302 the same, 27 lower
+- The lowest scorers improved the most
+- Why scores slip, and a simple routine
+
+You will come away able to answer:
+- How do I rank higher in AI search results?
+- How do I rank in ChatGPT search?
+- Is there a ranking in AI search?
+- Can a website&#x27;s AI readiness score improve?
+- How fast can an AI readiness score change?
+- Why did my website&#x27;s score go down?
+- How often should I check my website for AI search?
+- Does a higher readiness score mean more AI mentions?
+
+Key facts in this episode:
+- 401 home pages scored between 25 November and 19 December 2026; 399 could be scored again on 20 December
+- 70 scored higher, 302 stayed the same, 27 scored lower
+- The middle score went from 70 to 72 out of 100
+- 18 websites rose by 10 points or more; their middle score went from 44 to 81
+
+Searches this episode answers: how to rank higher in ai search, how to rank in ai search results, how to rank in chatgpt, how to rank on gemini, ai readiness score.
+
+Next, episode 10: AI visibility checker: test your website free, from your browser or from Claude
+The ten episodes build on each other, so they are best heard in order.
+
+Read more: https://geoaipilot.com/can-chatgpt-read-your-website
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+The study shows that readiness can be raised and lost. It does not show that mentions follow. The audit is our own product. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep19.m4a" length="625211" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e09</guid>
+<pubDate>Thu, 24 Dec 2026 18:09:00 +0000</pubDate><itunes:duration>151</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/can-chatgpt-read-your-website</link></item><item><title>AI visibility checker: test your website free, from your browser or from Claude</title><description>Season 2, episode 10 of 10. Can AI assistants read your website, and do they name your business? Two questions, two free checks, and how to read the results without fooling yourself.
+
+Two different questions need two different checks: can AI assistants read your website, and do they name your business? This episode shows a free way to test each, what the results mean, and how to turn checking into a habit.
+
+In this episode:
+- Two questions: can they read you, and do they name you
+- The free audit: a score and what to fix first
+- The same check from inside Claude
+- The free AI visibility check, and how to read it
+- A habit that takes minutes a month
+
+You will come away able to answer:
+- Is there a free AI visibility checker?
+- How do I check if AI can read my website?
+- How do I check if ChatGPT mentions my business?
+- How do I check my website from inside Claude?
+- What is the difference between AI readiness and AI visibility?
+- Why do AI answers change every time I ask?
+- What does it mean if AI does not name my business?
+- How often should I run an AI visibility check?
+
+Key facts in this episode:
+- The free audit gives a home page a score out of 100, with the evidence behind each check and what to fix first
+- The free GEOAIPilot connector runs the same check from inside Claude and changes nothing on your website
+- The free AI visibility check sends your questions to real AI assistants and shows the full answers
+- Its results are samples from each model&#x27;s own knowledge, not live web results
+
+Searches this episode answers: ai visibility checker, ai visibility tool, ai visibility report, check if chatgpt mentions my business, ai search checker.
+
+This is the last episode of season 2. Season 1 explains how AI assistants find and read a business; start there if you are new, or send this to someone who runs a business.
+
+Read more: https://geoaipilot.com/free-tools/ai-visibility-check
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+Visibility results are a snapshot, not a ranking: answers change from one run to the next. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</description><itunes:summary>Season 2, episode 10 of 10. Can AI assistants read your website, and do they name your business? Two questions, two free checks, and how to read the results without fooling yourself.
+
+Two different questions need two different checks: can AI assistants read your website, and do they name your business? This episode shows a free way to test each, what the results mean, and how to turn checking into a habit.
+
+In this episode:
+- Two questions: can they read you, and do they name you
+- The free audit: a score and what to fix first
+- The same check from inside Claude
+- The free AI visibility check, and how to read it
+- A habit that takes minutes a month
+
+You will come away able to answer:
+- Is there a free AI visibility checker?
+- How do I check if AI can read my website?
+- How do I check if ChatGPT mentions my business?
+- How do I check my website from inside Claude?
+- What is the difference between AI readiness and AI visibility?
+- Why do AI answers change every time I ask?
+- What does it mean if AI does not name my business?
+- How often should I run an AI visibility check?
+
+Key facts in this episode:
+- The free audit gives a home page a score out of 100, with the evidence behind each check and what to fix first
+- The free GEOAIPilot connector runs the same check from inside Claude and changes nothing on your website
+- The free AI visibility check sends your questions to real AI assistants and shows the full answers
+- Its results are samples from each model&#x27;s own knowledge, not live web results
+
+Searches this episode answers: ai visibility checker, ai visibility tool, ai visibility report, check if chatgpt mentions my business, ai search checker.
+
+This is the last episode of season 2. Season 1 explains how AI assistants find and read a business; start there if you are new, or send this to someone who runs a business.
+
+Read more: https://geoaipilot.com/free-tools/ai-visibility-check
+Free check of your website: https://geoaipilot.com
+All episodes: https://geoaipilot.com/podcast
+
+Visibility results are a snapshot, not a ranking: answers change from one run to the next. Nobody can guarantee that ChatGPT, Claude, Gemini or Perplexity will mention a business.
+
+Read by a computer-generated voice, from a script by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep20.m4a" length="630066" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s2-e10</guid>
+<pubDate>Thu, 24 Dec 2026 18:10:00 +0000</pubDate><itunes:duration>152</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools/ai-visibility-check</link></item>
 </channel></rss>
