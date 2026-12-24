@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>The GEOAIPilot Podcast</title><link>https://geoaipilot.com/</link><atom:link href="https://secular-labs.github.io/geoaipilot-podcast/feed-spotify.xml" rel="self" type="application/rss+xml"/><language>en</language>
-<description>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose. This series explains, in plain language, how those AI assistants find, read and recommend a business, and what you can do about it. Ten short episodes: what GEO (generative engine optimization) is, why context matters, how AI crawlers read a website, what we found on the top 100 websites, the checks that matter on your own site, how to measure whether assistants mention you, and a case study. Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose. This series explains, in plain language, how those AI assistants find, read and recommend a business, and what you can do about it. Ten short episodes: what GEO (generative engine optimization) is, why context matters, how AI crawlers read a website, what we found on the top 100 websites, the checks that matter on your own site, how to measure whether assistants mention you, and a case study. Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</itunes:summary><itunes:author>GEOAIPilot</itunes:author>
+<description>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose. This series explains, in plain language, how those AI assistants find, read and recommend a business, and what you can do about it. Ten short episodes: what GEO (generative engine optimization) is, why context matters, how AI crawlers read a website, what we found on the top 100 websites, the checks that matter on your own site, how to measure whether assistants mention you, and a case study. More at https://geoaipilot.com Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose. This series explains, in plain language, how those AI assistants find, read and recommend a business, and what you can do about it. Ten short episodes: what GEO (generative engine optimization) is, why context matters, how AI crawlers read a website, what we found on the top 100 websites, the checks that matter on your own site, how to measure whether assistants mention you, and a case study. More at https://geoaipilot.com Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</itunes:summary><itunes:author>GEOAIPilot</itunes:author>
 <itunes:owner><itunes:name>GEOAIPilot (Secular Labs)</itunes:name><itunes:email>geoaipilot@secularlabs.co</itunes:email></itunes:owner>
 <copyright>© 2026 Secular Labs</copyright><itunes:image href="https://secular-labs.github.io/geoaipilot-podcast/cover.png"/><image><url>https://secular-labs.github.io/geoaipilot-podcast/cover.png</url><title>The GEOAIPilot Podcast</title><link>https://geoaipilot.com/</link></image>
 <itunes:category text="Business"><itunes:category text="Marketing"/></itunes:category><itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type>
 <item><title>Is your business visible to ChatGPT, Claude, Gemini and Perplexity?</title><description>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose, and get one answer that names a few businesses. This episode explains how those assistants read a website and decide whom to recommend, what GEO (generative engine optimization) is, and what we found when we checked the top 100 websites for pages a business can hold.
 
+Read more: https://geoaipilot.com/can-chatgpt-read-your-website
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Your customers now ask ChatGPT, Claude, Gemini or Perplexity who to choose, and get one answer that names a few businesses. This episode explains how those assistants read a website and decide whom to recommend, what GEO (generative engine optimization) is, and what we found when we checked the top 100 websites for pages a business can hold.
+
+Read more: https://geoaipilot.com/can-chatgpt-read-your-website
 
 Free check of your website: https://geoaipilot.com
 
@@ -17,9 +21,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep01.m4a" length="1435186" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e01</guid>
 <pubDate>Wed, 23 Dec 2026 12:01:00 +0000</pubDate><itunes:duration>346</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/can-chatgpt-read-your-website</link></item><item><title>The simple idea behind getting found by AI</title><description>GEO is not one page or one tag. The same business needs different content for different questions, so the work starts with context. This episode sets out the five kinds of context we settle before any page is written, shows where each one appears on a website, and explains why this part needs people.
 
+Read more: https://geoaipilot.com/research-seo-to-geo
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>GEO is not one page or one tag. The same business needs different content for different questions, so the work starts with context. This episode sets out the five kinds of context we settle before any page is written, shows where each one appears on a website, and explains why this part needs people.
+
+Read more: https://geoaipilot.com/research-seo-to-geo
 
 Free check of your website: https://geoaipilot.com
 
@@ -27,9 +35,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep02.m4a" length="1156731" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e02</guid>
 <pubDate>Wed, 23 Dec 2026 12:02:00 +0000</pubDate><itunes:duration>280</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-seo-to-geo</link></item><item><title>How ChatGPT and Claude read your website</title><description>Before an AI assistant can name a business, a crawler has to reach its pages and find text on them. This episode explains the three kinds of AI crawler, the robots.txt file that lets them in or keeps them out, and why a page can be open and still look empty.
 
+Read more: https://geoaipilot.com/check-ai-crawlers
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Before an AI assistant can name a business, a crawler has to reach its pages and find text on them. This episode explains the three kinds of AI crawler, the robots.txt file that lets them in or keeps them out, and why a page can be open and still look empty.
+
+Read more: https://geoaipilot.com/check-ai-crawlers
 
 Free check of your website: https://geoaipilot.com
 
@@ -37,9 +49,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep03.m4a" length="984384" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e03</guid>
 <pubDate>Wed, 23 Dec 2026 12:03:00 +0000</pubDate><itunes:duration>238</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/check-ai-crawlers</link></item><item><title>We checked 100 top websites. Here is what we found</title><description>A business holds pages on other people&#x27;s websites: a company page, a listing, a channel. We checked the 100 highest-ranked public-facing websites to see which of those pages AI crawlers are allowed to read. This episode walks through how we did it and what we found.
 
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>A business holds pages on other people&#x27;s websites: a company page, a listing, a channel. We checked the 100 highest-ranked public-facing websites to see which of those pages AI crawlers are allowed to read. This episode walks through how we did it and what we found.
+
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
 
 Free check of your website: https://geoaipilot.com
 
@@ -47,9 +63,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep04.m4a" length="935441" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e04</guid>
 <pubDate>Wed, 23 Dec 2026 12:04:00 +0000</pubDate><itunes:duration>226</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-can-ai-read-your-business-page</link></item><item><title>Why AI can&#x27;t read your social media pages</title><description>Most businesses put their first effort into social profiles. In our study, the best-known social sites blocked every AI crawler we tested. This episode explains what that means, what it does not mean, and where a business should put its facts instead.
 
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Most businesses put their first effort into social profiles. In our study, the best-known social sites blocked every AI crawler we tested. This episode explains what that means, what it does not mean, and where a business should put its facts instead.
+
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
 
 Free check of your website: https://geoaipilot.com
 
@@ -57,9 +77,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep05.m4a" length="694524" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e05</guid>
 <pubDate>Wed, 23 Dec 2026 12:05:00 +0000</pubDate><itunes:duration>168</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-can-ai-read-your-business-page</link></item><item><title>Where to put your business so AI can read it</title><description>If the big social sites are closed to AI crawlers, where can a business hold a page that is open? This episode goes through the pages in our study that passed both tests: the crawler is allowed in, and the text is on the page.
 
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>If the big social sites are closed to AI crawlers, where can a business hold a page that is open? This episode goes through the pages in our study that passed both tests: the crawler is allowed in, and the text is on the page.
+
+Read more: https://geoaipilot.com/research-can-ai-read-your-business-page
 
 Free check of your website: https://geoaipilot.com
 
@@ -67,9 +91,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep06.m4a" length="778014" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e06</guid>
 <pubDate>Wed, 23 Dec 2026 12:06:00 +0000</pubDate><itunes:duration>188</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/research-can-ai-read-your-business-page</link></item><item><title>Is your website ready for AI?</title><description>Your own website is the one page whose rules you control. This episode goes through the six groups of checks in our free audit, what we saw when we audited 401 websites, and the order in which to fix things.
 
+Read more: https://geoaipilot.com/free-tools
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>Your own website is the one page whose rules you control. This episode goes through the six groups of checks in our free audit, what we saw when we audited 401 websites, and the order in which to fix things.
+
+Read more: https://geoaipilot.com/free-tools
 
 Free check of your website: https://geoaipilot.com
 
@@ -77,9 +105,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep07.m4a" length="929440" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e07</guid>
 <pubDate>Wed, 23 Dec 2026 12:07:00 +0000</pubDate><itunes:duration>224</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/free-tools</link></item><item><title>How to write pages Gemini and Perplexity can quote</title><description>An assistant writes one answer and draws it from pages it can use. This episode is about the writing itself: starting from real customer questions, giving direct answers, stating facts plainly, and showing who stands behind the page.
 
+Read more: https://geoaipilot.com/services
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>An assistant writes one answer and draws it from pages it can use. This episode is about the writing itself: starting from real customer questions, giving direct answers, stating facts plainly, and showing who stands behind the page.
+
+Read more: https://geoaipilot.com/services
 
 Free check of your website: https://geoaipilot.com
 
@@ -87,9 +119,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep08.m4a" length="814626" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e08</guid>
 <pubDate>Wed, 23 Dec 2026 12:08:00 +0000</pubDate><itunes:duration>196</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/services</link></item><item><title>Do ChatGPT, Claude, Gemini and Perplexity mention you?</title><description>A readiness score and a mention are two different things. This episode explains how we test whether AI assistants name a business, shares our own first result, and shows how any business can run the same test in an hour.
 
+Read more: https://geoaipilot.com/how-we-test
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>A readiness score and a mention are two different things. This episode explains how we test whether AI assistants name a business, shares our own first result, and shows how any business can run the same test in an hour.
+
+Read more: https://geoaipilot.com/how-we-test
 
 Free check of your website: https://geoaipilot.com
 
@@ -97,9 +133,13 @@ Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPi
 <enclosure url="https://secular-labs.github.io/geoaipilot-podcast/audio/ep09.m4a" length="822887" type="audio/x-m4a"/><guid isPermaLink="false">geoaipilot-podcast-s1-e09</guid>
 <pubDate>Wed, 23 Dec 2026 12:09:00 +0000</pubDate><itunes:duration>199</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://geoaipilot.com/how-we-test</link></item><item><title>Case study: getting one business ready for AI</title><description>AdOpsMind is an advertising operations outsourcing company. With its approval, this episode goes through the work we did on its website: what the first audit found, what was changed, the scores before and after, what AdOpsMind itself reports, and the limits of what one case can show.
 
+Read more: https://geoaipilot.com/research-adopsmind-case-study
+
 Free check of your website: https://geoaipilot.com
 
 Read by a computer-generated voice, from scripts by the GEOAIPilot team. GEOAIPilot is a commercial service and a project of Secular Labs. It is not affiliated with OpenAI, Anthropic, Google or Perplexity. Nobody can guarantee that an AI assistant will mention a business.</description><itunes:summary>AdOpsMind is an advertising operations outsourcing company. With its approval, this episode goes through the work we did on its website: what the first audit found, what was changed, the scores before and after, what AdOpsMind itself reports, and the limits of what one case can show.
+
+Read more: https://geoaipilot.com/research-adopsmind-case-study
 
 Free check of your website: https://geoaipilot.com
 
