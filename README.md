@@ -1,4 +1,4 @@
-# The GEOAIPilot Podcast
+# The GEOAIPilot Podcast: AI SEO and AI Search Optimization
 
 Feed, cover and audio for the GEOAIPilot podcast, served with GitHub Pages.
 
